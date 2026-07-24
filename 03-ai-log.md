@@ -1,0 +1,5 @@
+Trong buổi lab, em sử dụng ChatGPT như một trợ lý để hỗ trợ học tập. AI giúp em brainstorm ý tưởng, giải thích các lệnh Git và Python, hướng dẫn thiết lập môi trường, sửa lỗi chương trình và giải thích cách sử dụng Gemini API. Nhờ đó, em có thể hiểu quy trình thực hiện bài lab nhanh hơn và tiết kiệm thời gian tìm kiếm tài liệu.
+
+Tuy nhiên, AI không phải lúc nào cũng đưa ra câu trả lời chính xác. Có một trường hợp AI cho rằng lỗi kích hoạt virtual environment là do em đang ở sai thư mục, trong khi nguyên nhân thực tế là project chưa có thư mục venv. Điều này xảy ra vì AI chưa có đủ thông tin về cấu trúc project và môi trường làm việc của em.
+
+Để khắc phục, em đã điều chỉnh cách đặt câu hỏi bằng cách gửi thêm ảnh chụp màn hình, kết quả các lệnh trong terminal và mô tả rõ cấu trúc project. Đồng thời, em yêu cầu AI giải thích từng bước thay vì chỉ đưa ra lệnh để chạy. Sau khi có thêm ngữ cảnh, AI đã xác định đúng nguyên nhân và đưa ra hướng xử lý phù hợp. Qua trải nghiệm này, em nhận thấy AI là công cụ hỗ trợ hiệu quả, nhưng người dùng vẫn cần kiểm tra và xác minh kết quả thay vì phụ thuộc hoàn toàn.
